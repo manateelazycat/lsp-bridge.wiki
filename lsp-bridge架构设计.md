@@ -1,5 +1,3 @@
-![EAF 架构图](https://github.com/manateelazycat/emacs-application-framework/raw/master/img/framework.png)
-
 [EAF](https://github.com/emacs-eaf/emacs-application-framework/)补强了Emacs的多媒体生态后，Emacs离VSCode这种现代IDE最大的差距就是代码语法补全，VSCode通过[LSP](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/)协议实现了绝大多数编程语言的智能语法补全，而且操作性能极佳。
 
 虽然Emacs也有lsp-mode和eglot，但是受制于Emacs自身的单线程限制，如果LSP Server发送消息太多时，Emacs会因为处理不过来而卡住，使用体验很不好。
@@ -10,7 +8,7 @@ lsp-bridge通过Python多线程技术在Emacs和LSP Server之间建立一个缓�
 
 下面，我们通过讲解lsp-bridge架构协议图来学习其设计思想和协议细节：
 
-![lsp-bridge 架构图](https://github.com/manateelazycat/lsp-bridge/raw/master/img/framework.png)
+![lsp-bridge 架构图](https://github.com/manateelazycat/lsp-bridge/raw/master/framework.png)
 
 ### 工程模型
 首先上图分为两种模型，上面的部分是单文件模型，下面半部分是项目模型。
@@ -242,7 +240,7 @@ else:
 
 ### 安装和使用lsp-bridge
 
-![lsp-bridge截图](https://github.com/manateelazycat/lsp-bridge/raw/master/img/screenshot.png)
+![lsp-bridge截图](https://github.com/manateelazycat/lsp-bridge/raw/master/screenshot.png)
 
 lsp-bridge安装很简单， 为了保持最新的内容， 请大家直接查看 lsp-bridge 的[README](https://github.com/manateelazycat/lsp-bridge)
 
