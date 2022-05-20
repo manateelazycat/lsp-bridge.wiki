@@ -7,17 +7,31 @@
 
    3. 运行 `jdtls -h`，确保`jdtls`命令在全局可找到。
 
-    `
-       usage: jdtls [-h] [--validate-java-version | --no-validate-java-version] [--jvm-arg JVM_ARG]
+```sh
+jdtls -h
+usage: jdtls [-h] [--validate-java-version | --no-validate-java-version] [--jvm-arg JVM_ARG]
 
-       options:
-           -h, --help            show this help message and exit  
-         --validate-java-version, --no-validate-java-version
-         --jvm-arg JVM_ARG     An additional JVM option (can be used multiple times. Note, use with equal sign.
-                               For example: --jvm-arg=-Dlog.level=ALL
-     `
+options:
+  -h, --help            show this help message and exit  
+  --validate-java-version, --no-validate-java-version
+  --jvm-arg JVM_ARG     An additional JVM option (can be used multiple times. Note, use with equal sign.
+                        For example: --jvm-arg=-Dlog.level=ALL
+```
 
-## 最小配置
+## 配置
 
-## 注意事项
+  **在你的配置中增加 `(require 'lsp-bridge-jdtls)`**
 
+## 其他
+
+### 为什么需要 `(require 'lsp-bridge-jdtls)`
+
+ 因为[jdtls](https://github.com/eclipse/eclipse.jdt.ls#running-from-the-command-line)要求每个项目需要指定一个唯一的数据目录，也就是启动命令中的`-data`参数。
+
+ 但是默认的[langserver/jdtls.json](https://github.com/manateelazycat/lsp-bridge/blob/master/langserver/jdtls.json)是不支持根据项目指定`-data`参数，所以[lsp-bridge-jdtls.el](https://github.com/manateelazycat/lsp-bridge/blob/master/lsp-bridge-jdtls.el)主要的作用是动态的指定一些用户相关的配置，让jdtls能拿到正确的启动参数。
+
+  当你`(require 'lsp-bridge-jdtls)`后，他会在`java-mode-hook`中添加`lsp-bridge-get-lang-server-by-project`的实现来[自定义语言服务器配置](https://github.com/manateelazycat/lsp-bridge/blob/master/README.zh-CN.md#%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AF%AD%E8%A8%80%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%85%8D%E7%BD%AE)。
+```elisp
+(add-hook 'java-mode-hook (lambda ()
+                            (setq-local lsp-bridge-get-lang-server-by-project 'lsp-bridge-get-jdtls-server-by-project)))
+```
