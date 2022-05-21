@@ -22,7 +22,17 @@ options:
 
   **在你的配置中增加 `(require 'lsp-bridge-jdtls)`**
 
-## 其他
+### lombok配置
+
+   将lombok的路径加入到`lsp-bridge-jdtls-jvm-args`参数中，在生成配置时会加入到command参数中。 
+   例如:
+```elisp
+  (setq lsp-bridge-jdtls-jvm-args '("-javaagent:/home/archer/.m2/repository/org/projectlombok/lombok/1.18.22/lombok-1.18.22.jar"))
+```
+  注意：如果项目配置已经生成，那么新加入的`lsp-bridge-jdtls-jvm-args`参数将不会生效，需要删除旧的配置或手动加入已经生成的配置文件中。
+       默认配置文件位置是: `~/.cache/lsp-bridge-jdtls/${porject-name}-${project-name-hash}`/jdtls.json` 修改或删除即可。
+
+# 其他
 
 ### 为什么需要 `(require 'lsp-bridge-jdtls)`
 
