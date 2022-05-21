@@ -30,7 +30,7 @@ options:
   (setq lsp-bridge-jdtls-jvm-args '("-javaagent:/home/archer/.m2/repository/org/projectlombok/lombok/1.18.22/lombok-1.18.22.jar"))
 ```
   注意：如果项目配置已经生成，那么新加入的`lsp-bridge-jdtls-jvm-args`参数将不会生效，需要删除旧的配置或手动加入已经生成的配置文件中。
-       默认配置文件位置是: `~/.cache/lsp-bridge-jdtls/${porject-name}-${project-name-hash}`/jdtls.json` 修改或删除即可。
+       默认配置文件位置是: `~/.cache/lsp-bridge-jdtls/${porject-name}-${project-path-hash}`/jdtls.json` 修改或删除即可。
 
 # 其他
 
