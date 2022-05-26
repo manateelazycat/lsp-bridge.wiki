@@ -11,5 +11,6 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 ** Environment
 - [[NixOS]]: NixOS configure
 
-** Hacking
+** Developer
 - [[lsp-bridge架构设计]]: lsp-bridge架构设计、原理和实现细节
+- [[使用和编写测试][测试用例编写]]: 怎么写测试用例，帮助我们更快的开发
