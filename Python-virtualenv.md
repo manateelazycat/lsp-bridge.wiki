@@ -1,3 +1,5 @@
+**Since not every virtualenv has installed epc, you may need to configure `lsp-bridge-python-command` as the environment to run epc.**
+
 First, ensure that `virtualenv` and `virtualenvwrapper` are installed and the `WORKON_HOME` exists.(That is, the `workon` command works properly.)
 
 Install pyvenv: https://github.com/jorgenschaefer/pyvenv
