@@ -26,5 +26,6 @@ Then add following to you config.(Please change the path to your own.)
           (lambda ()
             (lsp-bridge-restart-process)))
 ```
+You can also use the name associated with the project name as the custom json file.
 
 Always restart lsp-bridge when you switch venv.
