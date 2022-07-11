@@ -22,7 +22,7 @@ Then add following to you config.(Please change the path to your own.)
 
     custom-config))
 
-(setq lsp-bridge-get-lang-server-by-project 'local/lsp-bridge-get-lang-server-by-project)
+(add-hook 'python-mode-hook (lambda () (setq-local lsp-bridge-get-lang-server-by-project 'local/lsp-bridge-get-lang-server-by-project)))
 
 (add-hook 'pyvenv-post-activate-hooks
           (lambda ()
