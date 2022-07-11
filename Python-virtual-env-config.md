@@ -1,3 +1,5 @@
+First, ensure that `virtualenv` and `virtualenvwrapper` are installed and the `WORKON_HOME` exists.(That is, the `workon` command works properly.)
+
 Install pyvenv: https://github.com/jorgenschaefer/pyvenv
 
 Then add following to you config.(Please change the path to your own.)
