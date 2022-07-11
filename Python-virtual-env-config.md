@@ -1,0 +1,30 @@
+Install pyvenv: https://github.com/jorgenschaefer/pyvenv
+
+Then add following to you config.(Please change the path to your own.)
+
+```elisp
+(defun local/lsp-bridge-get-lang-server-by-project (project-path filepath)
+  (let* ((json-object-type 'plist)
+         (custom-dir (expand-file-name ".cache/lsp-bridge/pyright" user-emacs-directory))
+         (default-config (json-read-file (expand-file-name "repo/lsp-bridge/langserver/pyright.json" user-emacs-directory)))
+         (settings (plist-get default-config :settings))
+         (custom-config (expand-file-name (format "%s/%s" custom-dir "pyright.json") user-emacs-directory))
+         )
+
+    (plist-put settings :pythonPath (executable-find "python"))
+
+    (make-directory (file-name-directory custom-config) t)
+
+    (with-temp-file custom-config
+      (insert (json-encode default-config)))
+
+    custom-config))
+
+(setq lsp-bridge-get-lang-server-by-project 'local/lsp-bridge-get-lang-server-by-project)
+
+(add-hook 'pyvenv-post-activate-hooks
+          (lambda ()
+            (lsp-bridge-restart-process)))
+```
+
+Always restart lsp-bridge when you switch venv.
