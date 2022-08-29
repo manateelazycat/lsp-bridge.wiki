@@ -8,6 +8,7 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 ** Config
 - [[Eclipse-JDT-Language-Server][JDTLS配置]]: Java编程环境配置
 - [[Python virtualenv]]: Python 虚拟环境
+- [[Tabnine]]: Tabnine
 
 ** Environment
 - [[NixOS]]: NixOS configure
