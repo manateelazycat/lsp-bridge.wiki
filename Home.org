@@ -6,8 +6,8 @@ This wiki is a collection of useful information and helpful tips built by the ls
 Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki/_new][new page]] whenever necessary, be sure to follow the [[https://github.com/manateelazycat/lsp-bridge/blob/master/CODE_OF_CONDUCT.md][code of conduct]]. Thank you for your contribution!
 
 ** Config
-- [[Eclipse-JDT-Language-Server][JDTLS配置]]: Java编程环境配置
-- [[Python virtualenv]]: Python 虚拟环境
+- [[Eclipse-JDT-Language-Server][Java JDTLS setup]]
+- [[Python virtualenv][Python virtual environment setup]: 
 - [[Tabnine]]: Tabnine
 
 ** Environment
