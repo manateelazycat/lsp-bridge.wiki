@@ -34,6 +34,24 @@ options:
   注意：如果项目配置已经生成，那么新加入的`lsp-bridge-jdtls-jvm-args`参数将不会生效，需要删除旧的配置或手动加入已经生成的配置文件中。
        默认配置文件位置是: `~/.cache/lsp-bridge-jdtls/${porject-name}-${project-path-hash}/jdtls.json` 修改或删除即可。
 
+### 多个项目的Java workspace配置
+   通过`lsp-bridge-get-workspace-folder`可以支持在一个workspace目录下的多个项目。以下是一个例子。[issue 323](https://github.com/manateelazycat/lsp-bridge/issues/323)有更多的细节。
+
+```
+(defun my-lsp-bridge-workspace (proj)
+  (let* ((proj-2-workspace
+          '(("/home/user/projects/workspace1/proj1" .
+             "file:///home/user/projects/workspace1/")
+            ("/home/user/projects/workspace2/proj2" .
+             "file:///home/user/projects/workspace2/")))
+         (kv (assoc proj proj-2-workspace)))
+    (when kv
+        (cdr kv))))
+
+(custom-set-variables '(lsp-bridge-get-workspace-folder 'my-lsp-bridge-workspace))
+```
+
+
 # 其他
 
 ### 为什么需要 `(require 'lsp-bridge-jdtls)`
