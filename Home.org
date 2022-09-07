@@ -7,7 +7,7 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 
 ** Config
 - [[Eclipse-JDT-Language-Server][Java JDTLS setup]]
-- [[Python virtualenv][Python virtual environment setup]: 
+- [[Python virtualenv][Python virtual environment setup]]
 - [[Tabnine]]: Tabnine
 
 ** Environment
