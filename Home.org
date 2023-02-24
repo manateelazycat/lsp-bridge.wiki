@@ -16,3 +16,5 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 ** Developer
 - [[lsp-bridge架构设计]]: lsp-bridge架构设计、原理和实现细节
 - [[使用和编写测试][测试用例编写]]: 怎么写测试用例，帮助我们更快的开发
+- [[优化 Python 性能][优化 Python 性能]]: 通过性能分析器，分析lsp-bridge 的性能瓶颈
+- [[Optimize Python performance][Optimize Python performance]]: Through the performance analyzer, analyze the performance bottleneck of lsp-bridge
