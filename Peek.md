@@ -42,5 +42,5 @@ If now we peek through `func4`, the history will become:
 func1 -> func2 < [func4]
 ```
 
-The < means you created a branch here. The current branch goes to func4, and the other one goes to func3. Type <left> to move to func2 again, and type <up>/<down> to switch between the branches. Congratulations! You just learned the most effective way to browse in a tree-like code reading history.
+The < means you created a branch here. The current branch goes to func4, and the other one goes to func3. You can type <up>/<down> to switch between the branches. Congratulations! You just learned the most effective way to browse in a tree-like code reading history.
 
