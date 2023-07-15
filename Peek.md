@@ -1,3 +1,5 @@
+[[Peek [简体中文版] ]]
+
 # How to use `lsp-bridge-peek`?
 
 ![lsp-bridge-peek](https://github.com/AllTheLife/pictures/blob/main/2023-07-15_21-37.png)
