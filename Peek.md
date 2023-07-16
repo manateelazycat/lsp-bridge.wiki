@@ -46,3 +46,14 @@ func1 -> func2 < [func4]
 
 The < means you created a branch here. The current branch goes to func4, and the other one goes to func3. You can type <up>/<down> to switch between the branches. Congratulations! You just learned the most effective way to browse in a tree-like code reading history.
 
+# What is the difference between lsp-bridge-peek and lsp-bridge-find-references?
+
+Have you ever experienced a messy buffer-list when reading code? Have you ever tried to find the buffer you just looked at by jumping through many buffers? Have you ever been exhausted by facing many buffers to delete?
+
+Don't worry, `lsp-bridge-peek` won't have this problem. All browsing happens in a dedicated peek window. When you're done, just press C-g and the birds will chirp, the water will gurgle, and the clouds will be light and breezy. Your work environment is still lovely :)
+
+In addition, `lsp-bridge-peek` records your browsing history, so you can freely jump between them without having to rack your brain to remember which symbol you just saw. This reduces the time users spend managing buffers and work environments, and effectively reduces the cognitive load.
+
+In conclusion, I believe `lsp-bridge-peek` is a tool that is committed to making it easier and more convenient for users to read code.
+
+Of course, I am not comparing the pros and cons of `lsp-bridge-peek` and `lsp-bridge-find-references`. `lsp-bridge-find-references` is an extremely powerful code refactoring tool that can play a role that `lsp-bridge-peek` can't match when adjusting code. `lsp-bridge-peek` and `lsp-bridge-find-references` are almost completely different tools, and they can work wonders when they are in the best position for themselves. Therefore, the specific tool to use should be based on your current needs, and you should not let the tool bind you, just follow your heart😉
