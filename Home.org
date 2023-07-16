@@ -9,7 +9,7 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 - [[Eclipse-JDT-Language-Server][Java JDTLS setup]]
 - [[Python virtualenv][Virtualenv setup]]
 - [[Tabnine]]
-- [[Peek]]
+- [[Peek]] ([[Peek [简体中文版] ]])
 
 ** Environment
 - [[NixOS]]: NixOS configure
