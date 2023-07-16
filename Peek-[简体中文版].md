@@ -40,3 +40,15 @@ func1 -> func2 < [func4]
 ```
 
 `<` 表示您在此处创建了一个分支。当前分支是 `func4`，而另一个分支是 `func3`。你可以通过键入 `<up>`/`<down>` 在分支之间切换。恭喜！您刚刚学会了一种浏览树状代码阅读历史的最有效方法。
+
+# `lsp-bridge-peek` 与 `lsp-bridge-find-references` 的区别？
+
+你可曾经历过在读代码时独自对着一长串的buffer-list独自凌乱？你可曾在众多buffer中跳转试图找回自己刚刚看的那个？你可曾面对着许多要删除的buffer心力交瘁？
+
+不用担心，`lsp-bridge-peek` 就不会有这个问题。一切浏览都只在专门的 peek window 中发生，当你查看完毕，只需一个 `C-g`，顿时鸟鸣啾啾、流水潺潺、云淡风轻，你的工作环境仍然是那幅可爱的模样（笑
+
+而且，`lsp-bridge-peek` 会记录下来你查看的历史记录，你可以在这之中自由地跳转，而不用耗费脑筋去记住刚刚看到了哪个 symbol，减少了用户花在管理buffer和工作环境上的时间，有效减轻了大脑负担。
+
+综上，我认为 `lsp-bridge-peek` 是一个致力于让用户读代码更加轻松方便的工具。
+
+当然，我并不是在比较 `lsp-bridge-peek` 和 `lsp-bridge-find-references` 的优劣。`lsp-bridge-find-references` 是一个极其强大的代码重构工具，在调整代码时能发挥的作用是 `lsp-bridge-peek` 望尘莫及的。`lsp-bridge-peek` 和 `lsp-bridge-find-references` 是近乎完全不同的工具，它们能够在最适合自己的情况下发挥出奇效。所以，具体使用哪一个工具应当看您当时的需求，不要让工具束缚住了自己，just 从心而为😉
