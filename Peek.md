@@ -46,6 +46,27 @@ func1 -> func2 < [func4]
 
 The < means you created a branch here. The current branch goes to func4, and the other one goes to func3. You can type <up>/<down> to switch between the branches. Congratulations! You just learned the most effective way to browse in a tree-like code reading history.
 
+## Implementing lsp-bridge-avy-peek
+The code is as follows:
+
+``` lisp
+(require 'avy)
+
+(defun lsp-bridge-avy-peek ()
+  "Peek any symbol in the file by avy jump."
+  (interactive)
+  (setq lsp-bridge-peek-ace-list (make-list 5 nil))
+  (setf (nth 1 lsp-bridge-peek-ace-list) (point))
+  (setf (nth 2 lsp-bridge-peek-ace-list) (buffer-name))
+  (save-excursion
+    (call-interactively 'avy-goto-word-0)
+    (lsp-bridge-peek)
+    (setf (nth 3 lsp-bridge-peek-ace-list) (buffer-name))
+    (setf (nth 4 lsp-bridge-peek-ace-list) (point))))
+```
+
+In fact, you can replace `avy-goto-word-0` in `(call-interactively 'avy-goto-word-0)` with any jump function you like, such as `avy-goto-char` or `avy-goto-char-2`. Of course, if you prefer ace, you can also replace the function with ace's jump type😉, just remember to change the `require` statement.
+
 # What is the difference between lsp-bridge-peek and lsp-bridge-find-references?
 
 Have you ever experienced a messy buffer-list when reading code? Have you ever tried to find the buffer you just looked at by jumping through many buffers? Have you ever been exhausted by facing many buffers to delete?
