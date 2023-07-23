@@ -41,6 +41,28 @@ func1 -> func2 < [func4]
 
 `<` 表示您在此处创建了一个分支。当前分支是 `func4`，而另一个分支是 `func3`。你可以通过键入 `<up>`/`<down>` 在分支之间切换。恭喜！您刚刚学会了一种浏览树状代码阅读历史的最有效方法。
 
+## 实现 `lsp-bridge-avy-peek`
+
+代码如下：
+
+``` lisp
+(require 'avy)
+
+(defun lsp-bridge-avy-peek ()
+  "Peek any symbol in the file by avy jump."
+  (interactive)
+  (setq lsp-bridge-peek-ace-list (make-list 5 nil))
+  (setf (nth 1 lsp-bridge-peek-ace-list) (point))
+  (setf (nth 2 lsp-bridge-peek-ace-list) (buffer-name))
+  (save-excursion
+    (call-interactively 'avy-goto-word-0)
+    (lsp-bridge-peek)
+    (setf (nth 3 lsp-bridge-peek-ace-list) (buffer-name))
+    (setf (nth 4 lsp-bridge-peek-ace-list) (point))))
+```
+
+事实上，你可以把 `(call-interactively 'avy-goto-word-0)` 中的 `avy-goto-word-0` 换成任何你喜欢的跳转函数，如`avy-goto-char`、`avy-goto-char-2`，当然，如果你喜欢ace，把函数换成ace的跳转类型也可以😉，只不过要记得更改 `require`
+
 # `lsp-bridge-peek` 与 `lsp-bridge-find-references` 的区别？
 
 你可曾经历过在读代码时独自对着一长串的buffer-list独自凌乱？你可曾在众多buffer中跳转试图找回自己刚刚看的那个？你可曾面对着许多要删除的buffer心力交瘁？
