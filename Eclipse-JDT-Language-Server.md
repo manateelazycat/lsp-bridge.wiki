@@ -65,3 +65,4 @@ options:
 (add-hook 'java-mode-hook (lambda ()
                             (setq-local lsp-bridge-get-lang-server-by-project 'lsp-bridge-get-jdtls-server-by-project)))
 ```
+注意：如果使用`use-package`来按需加载包，`(require 'lsp-bridge-jdtls)` 需要写在`:init`部分 确保正确执行`hook`
