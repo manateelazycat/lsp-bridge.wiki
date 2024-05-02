@@ -10,6 +10,7 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 - [[Python virtualenv][Virtualenv setup]]
 - [[Tabnine]]
 - [[Peek]] ([[Peek [简体中文版] ]])
+- [[Semantic Tokens]] ([[Semantic Tokens [简体中文版] ]])
 
 ** Environment
 - [[NixOS]]: NixOS configure
