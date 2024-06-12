@@ -11,6 +11,7 @@ Feel free to edit and create [[https://github.com/manateelazycat/lsp-bridge/wiki
 - [[Tabnine]]
 - [[Peek]] ([[Peek [简体中文版] ]])
 - [[Semantic Tokens]] ([[Semantic Tokens [简体中文版] ]])
+- [[Remind when editing a remote file]] ([[编辑远程文件提示]])
 
 ** Environment
 - [[NixOS]]: NixOS configure
